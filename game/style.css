@@ -1,0 +1,13 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #0b1026; overflow: hidden; }
+body { font-family: "Segoe UI", system-ui, sans-serif; }
+#stage { position: fixed; inset: 0; display: grid; place-items: center;
+  background: radial-gradient(120% 120% at 50% 0%, #1b2450 0%, #0b1026 70%); }
+#sky { width: min(100vw, 177.78vh); height: min(56.25vw, 100vh); display: block;
+  box-shadow: 0 24px 80px rgba(0,0,0,.65); cursor: crosshair; }
+#touch-controls { position: absolute; inset: auto 0 0 0; display: none;
+  justify-content: space-between; padding: 0 18px 84px; pointer-events: none; }
+#touch-controls button { pointer-events: auto; width: 58px; height: 58px; border-radius: 50%;
+  border: 1px solid rgba(140,220,255,.6); background: rgba(10,24,48,.45);
+  color: #bfe9ff; font-size: 18px; font-weight: 700; }
+@media (pointer: coarse) { #touch-controls { display: flex; } }
